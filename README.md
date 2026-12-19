@@ -2,15 +2,15 @@
 
 Páginas estáticas em pt-BR, sem dependências, JavaScript, fontes remotas ou analytics próprios. Responsável: Diego Luiz Bottega. Contato: uxar.app@outlook.com.
 
-## Publicação
+## Publicação e manutenção
 
-1. Crie o repositório público `Bottega/uxar-clipboard-site`.
-2. Envie **somente os arquivos desta pasta** para a raiz do branch `main`. Não publique o código do app, arquivos pessoais ou credenciais.
-3. Em Settings › Pages, escolha Deploy from a branch, branch `main`, pasta `/ (root)` e Save.
-4. Aguarde a publicação e confirme que as quatro páginas abrem publicamente com HTTPS.
-5. Só depois preencha SupportLinks no app. O ID da App Store continua dependendo do App Store Connect.
+1. Edite o HTML correspondente ou `styles.css` e revise o resultado.
+2. Envie **somente os arquivos do site** para a raiz do branch `main`. Não publique o código do app, arquivos pessoais ou credenciais.
+3. O Pages já está configurado em Deploy from a branch, `main`, `/ (root)`. Acompanhe a publicação pela aba Actions até terminar com sucesso.
+4. Confira que as quatro páginas abrem publicamente com HTTPS e mostram o conteúdo novo.
+5. Preserve os nomes dos arquivos para manter válidos os links do app. No projeto do app, o roteiro completo fica em `docs/site-publico.md`, e os endereços ficam em `UXARClipboard/Core/Help/Support.swift`.
 
-Endereços previstos (ainda dependem da publicação):
+Endereços publicados e validados por HTTPS em 19/12/2026:
 
 - Início: https://bottega.github.io/uxar-clipboard-site/
 - Suporte: https://bottega.github.io/uxar-clipboard-site/suporte.html
@@ -19,7 +19,7 @@ Endereços previstos (ainda dependem da publicação):
 
 ## Revisão
 
-Os textos foram preparados a partir da implementação e das decisões do app. O responsável deve revisar o conteúdo antes da publicação; não houve revisão jurídica profissional. Idiomas adicionais, revisão visual em navegadores e validação das URLs publicadas permanecem pendentes.
+Os textos foram preparados a partir da implementação e das decisões do app. O responsável deve revisar alterações antes da publicação; não houve revisão jurídica profissional. Idiomas adicionais e revisão visual completa em navegadores permanecem pendentes. O ID da App Store depende do App Store Connect e ainda precisa ser configurado no app.
 
 Referências consultadas em 19/12/2026:
 
